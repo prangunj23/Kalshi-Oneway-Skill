@@ -1,6 +1,6 @@
 ---
 name: Kalshi-Oneway-Skill
-description: A skill that searches Kalshi markets for arbitrage
+description: A skill that searches Kalshi markets for one directional arbitrage
 ---
 # Kalshi Oneway Market Arbitrage Finding Skill
 
